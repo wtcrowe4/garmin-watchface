@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Watch Face (fenix7x)",
+      "type": "monkeyc",
+      "request": "launch",
+      "device": "fenix7x",
+      "stopAtLaunch": false
+    }
+  ]
+}
